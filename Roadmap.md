@@ -1,6 +1,7 @@
 View Project Plan Gantt
 
-![Project_Plan_Gantt](C:\Users\Yue\Downloads\Automated_Pet_Feeding-main\Automated_Pet_Feeding-main\Project_Plan_Gantt.png)
+![image](https://user-images.githubusercontent.com/98624810/182036164-2563f236-5f61-43ee-b985-e82927cefd75.png)
+
 
 View issue list
 
